@@ -9,6 +9,11 @@ authors = [
 requires-python = ">=3.15"
 dependencies = [
     "fastapi[standard]>=0.165.0",
+    "google-genai>=3.6.1",
+    "httpx>=0.28.1",
+    "pydantic-settings>=2.16.3",
+    "pymupdf>=1.28.2",
+    "rank-bm25>=0.2.2",
     "uvicorn>=0.54.0",
 ]
 
